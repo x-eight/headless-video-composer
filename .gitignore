@@ -3,12 +3,12 @@
 test/
 test/*
 
-files/**/*.png
-files/**/*.webp
-files/**/*.jpg
-files/**/*.jpeg
-files/**/*.mp4
-files/**/*.mp3
+src/files/**/*.png
+src/files/**/*.webp
+src/files/**/*.jpg
+src/files/**/*.jpeg
+src/files/**/*.mp4
+src/files/**/*.mp3
 
 # Dependencies
 node_modules
