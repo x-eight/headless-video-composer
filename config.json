@@ -1,0 +1,29 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration": 5,
+  "outputFile": "output.mp4",
+  "background": {
+    "imagePath": "background.png"
+  },
+  "audio": {
+    "sourcePath": "music.mp3"
+  },
+  "videoOverlay": {
+    "sourcePath": "clip.mp4",
+    "x": 800,
+    "y": 400,
+    "width": 400,
+    "height": 225
+  },
+  "text": {
+    "content": "Rendered dynamically using JSON configuration!",
+    "x": 640,
+    "y": 100,
+    "fill": "#ffffff",
+    "fontSize": 40,
+    "fontFamily": "sans-serif",
+    "animate": true
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "headless-video-composer",
+  "version": "1.0.0",
+  "description": "Server-side video composition engine — compose videos programmatically from JSON with images, video overlays, text, and audio",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev src",
+    "start": "NODE_ENV=production node ./dist/index.js"
+  },
+  "keywords": [
+    "video",
+    "composition",
+    "headless",
+    "server-side",
+    "fabricjs",
+    "webcodecs",
+    "mp4",
+    "rendering"
+  ],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.2",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@mediabunny/server": "^1.45.3",
+    "canvas": "^2.11.2",
+    "fabric": "^7.4.0",
+    "mediabunny": "^1.45.3",
+    "webcodecs-polyfill": "^1.0.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "canvas"
+    ]
+  }
+}
